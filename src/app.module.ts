@@ -9,7 +9,7 @@ import { ShellModule } from './shell/shell.module';
       global: true,
     }),
     FileModule,
-    ShellModule,
+    // ShellModule,
     // OrderModule,
   ],
 })

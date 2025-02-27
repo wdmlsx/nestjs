@@ -22,9 +22,9 @@ export class FileController {
     return new FileTestDto(str);
   }
 
-  @Get('download')
+  // @Get('download')
   // @Header('Content-Disposition', 'attachment; filename="tt.rar"')
-  @ApiOperation({ summary: '测试下载' })
+  // @ApiOperation({ summary: '测试下载' })
   public async download(
     @Res({ passthrough: true }) res: Response,
   ): Promise<StreamableFile> {
